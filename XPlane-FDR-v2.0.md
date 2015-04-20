@@ -1,53 +1,38 @@
 
 
 ## Fields 
-This is time in seconds from the beginning of the recording.
-        time secon
-                        
-        - Temperature, in degrees C, of the ambient air near the airplane, at your current altitude
-        temp deg C
-        
-        - Longitude, in degrees
-        lon degre
 
-        - Latitude, in degrees
-        lat degre
+    time secon - This is time in seconds from the beginning of the recording.
 
-        // Height above mean sea level, in TRUE feet, regardless of any barometric pressure settings or other errors
-        h msl ft
+    temp deg C - Temperature, in degrees C, of the ambient air near the airplane, at your current altitude
 
-        - Radio altimeter indication
-        h rad ft
+    lon degre - Longitude, in degrees
 
-        ailn ratio
-        Aileron deflection, in ratio -1.0 (left) to +1.0 (right)
+    lat degre - Latitude, in degrees
 
-        elev ratio
-        Elevator deflection, in ratio -1.0 (nose down) to +1.0 (nose up)
+    h msl ft - Height above mean sea level, in TRUE feet, regardless of any barometric pressure settings or other errors
 
-        rudd ratio
-        Rudder deflection, in ratio -1.0 (nose down) to +1.0 (nose up)
+    h rad ft - Radio altimeter indication
 
-        ptch deg
-        Pitch in degrees (positive up)
+    ailn ratio - Aileron deflection, in ratio -1.0 (left) to +1.0 (right)
 
-        roll deg
-        Roll in degrees (positive right)
+    elev ratio - Elevator deflection, in ratio -1.0 (nose down) to +1.0 (nose up)
 
-        hdng deg
-        Heading in degrees TRUE
+    rudd ratio - Rudder deflection, in ratio -1.0 (nose down) to +1.0 (nose up)
 
-        speed KIAS
-        Indicated speed in knots
+    ptch deg - Pitch in degrees (positive up)
 
-        VVI ft/mn
-        Indicated vertical speed in feet per minute
+    roll deg - Roll in degrees (positive right)
 
-        slip deg
-        Indicated slip in degrees, positive nose-right
+    hdng deg - Heading in degrees TRUE
+
+    speed KIAS - Indicated speed in knots
+
+    VVI ft/mn - Indicated vertical speed in feet per minute
+
+    slip deg - Indicated slip in degrees, positive nose-right
 
         turn deg
-
         mach #
         AOA deg
         stall warn
