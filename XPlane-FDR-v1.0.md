@@ -1,6 +1,6 @@
 | Field | Unit | Notes |
 | ----- | ---- | ---- |
-|time|secon|	
+|time|secon| Time in seconds into the flight |	
 |temp|deg| Celsius |
 |lon|degree|	
 |lat|degree|	
@@ -63,7 +63,7 @@
 |DH ft	
 |Mcaut 0/1	
 |Mwarn 0/1	
-|GPWS 0/1	
+|GPWS|0/1| Ground Prox. Warning	
 |Mmode 0-4	
 |Mrang 0-6	
 |throt ratio	
@@ -94,11 +94,11 @@
 |torq ft*lb	
 |torq ft*lb	
 |torq ft*lb	
+|p-set|rpm|Prop. RPM	
 |p-set rpm	
 |p-set rpm	
 |p-set rpm	
-|p-set rpm	
-|p-pit deg	
+|p-pit deg|Prop. Pitch	
 |p-pit deg	
 |p-pit deg	
 |p-pit deg	
